@@ -1,0 +1,218 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+html,body{
+  height: 100%;
+  width: 100%;
+  color: #F9F6F3;
+  background-color: #080A09;
+}
+#content{
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 80%;
+  justify-content: space-around;
+}
+#upper-content{
+  width: 100%;
+  height: 40%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 20px 70px;
+}
+#header{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2.5rem;
+  width: 100%;
+  height: 100px;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+#header > h1{
+  font-family: "Cormorant Infant", serif;
+}
+.drink-card{
+  width: 15%;
+  height: 50%;
+  display: flex;
+  flex-direction: column; 
+  align-items: center;
+  justify-content: space-between;
+  /* box-shadow: 0px 0px 10px 10px rgb(104, 39, 2); */
+  border-radius: 30px;
+  padding: 20px 10px;
+
+  box-shadow:
+  0 10px 20px rgba(216, 80, 1, 0.35),
+  0 0 30px rgba(216, 80, 1, 0.25);
+
+  transition: all 0.3s ease;
+}
+.drink-card:hover{
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 20px 35px rgba(216, 80, 1, 0.45),
+    0 0 40px rgba(216, 80, 1, 0.35);
+}
+.drink-card img{
+  width: 160px;
+  height: 290px;
+}
+.drink-card > h2{
+  font-family: "Cormorant Infant", serif;
+  font-size: 1.8rem;
+  margin-top: 15px;
+}
+.drink-card > p:first-child{
+  font-size: 1.5rem;
+  color: #F9F6F3;
+}
+.drink-card > p:last-child{
+  font-family: "Cormorant Infant", serif;
+  font-size: 2rem;
+  margin-top: 10px;
+  color: rgb(216, 80, 1);
+}
+#lower-content{
+  width: 100%;
+  height: 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 80px;
+}
+#image{
+  width: 40%;
+  height: 100%;
+}
+#image img{
+  width: 500px;
+  height: 100%;
+  /* border: 1px white solid; */
+  object-fit: cover;
+  border-radius: 30px
+}
+#special-content{
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 18px;
+}
+#special-content h3{
+  color: rgb(216, 80, 1);
+  font-size: 1.1rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-family: "Montserrat", sans-serif;
+}
+#special-content h1{
+  font-size: 4rem;
+  line-height: 1.1;
+  font-family: "Cormorant Infant", serif;
+}
+#special-content span{
+  font-size: 1.2rem;
+  color: #cfcfcf;
+  font-family: "Montserrat", sans-serif;
+}
+#special-content p{
+  width: 90%;
+  color: #9e9e9e;
+  line-height: 1.8;
+  font-size: 1rem;
+  font-family: "Montserrat", sans-serif;
+}
+#special-content button{
+  width: fit-content;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 28px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 50px;
+  background: rgb(216, 80, 1);
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+#special-content button:hover{
+  transform: translateY(-3px);
+  background: rgb(240, 95, 11);
+  box-shadow:
+    0 10px 25px rgba(216, 80, 1, 0.35);
+}
+#special-content button svg{
+  width: 20px;
+  height: 20px;
+}
+#footer{
+  width: 100%;
+  height: 90px;
+  border-top: 1px solid rgba(216, 80, 1, 0.25);
+  margin-top: 80px;
+  padding: 0 70px;
+}
+#footer-content{
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer-left p,
+.footer-right p,
+.footer-center a{
+  color: #b5b5b5;
+  text-decoration: none;
+  font-family: "Montserrat", sans-serif;
+  transition: 0.3s ease;
+}
+.footer-center{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.footer-center span{
+  color: rgb(216, 80, 1);
+}
+.footer-center a:hover{
+  color: white;
+}
+.footer-right{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.social-icons{
+  display: flex;
+  gap: 12px;
+}
+.icon{
+  width: 38px;
+  height: 38px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  color: rgb(216, 80, 1);
+  font-size: 0.8rem;
+  font-weight: lighter;
+  cursor: pointer;
+  transition: 0.5s ease;
+}
+.icon:hover{
+  color: white;
+  transform: translateY(-3px);
+  font-size: 0.9rem;
+}
